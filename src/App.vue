@@ -33,7 +33,7 @@ const experienceDuration = computed(() => {
     copy.value.workHistory.map((experience) => experience.period),
     currentDate.value,
   )
-  return formatExperience(months >= 12 ? Math.round(months / 12) * 12 : months, locale.value)
+  return formatExperience(months >= 12 ? Math.floor(months / 12) * 12 : months, locale.value)
 })
 
 function openExperienceProject(title: string, trigger: HTMLElement) {
