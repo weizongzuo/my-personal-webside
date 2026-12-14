@@ -28,15 +28,13 @@ const locale = ref<Locale>(isLocale(savedLocale) ? savedLocale : 'ja')
 const projectSection = ref<InstanceType<typeof ProjectSection> | null>(null)
 const currentDate = ref(new Date())
 const copy = computed(() => messages[locale.value])
-const experienceDuration = computed(() =>
-  formatExperience(
-    calculateExperienceMonths(
-      copy.value.workHistory.map((experience) => experience.period),
-      currentDate.value,
-    ),
-    locale.value,
-  ),
-)
+const experienceDuration = computed(() => {
+  const months = calculateExperienceMonths(
+    copy.value.workHistory.map((experience) => experience.period),
+    currentDate.value,
+  )
+  return formatExperience(months >= 12 ? Math.round(months / 12) * 12 : months, locale.value)
+})
 
 function openExperienceProject(title: string, trigger: HTMLElement) {
   projectSection.value?.openProjectByTitle(title, trigger)
