@@ -123,7 +123,7 @@ export const messages: Record<Locale, PortfolioCopy> = {
     heroEducationDegree: '学士課程 卒業',
     heroSummaryTitle: 'キャリア概要',
     heroSummaryParagraphs: [
-      '{experience}以上のフロントエンド開発実務経験があります。Vue 2/3、React、TypeScriptを中心に、企業内業務システム、パートナーポータル、金融管理システム、鉄道の監視・診断システム（大画面可視化を含む）など、多様なWebアプリケーションの開発に携わってきました。また、EChartsとWebSocketを活用したリアルタイムデータ可視化を得意としています。',
+      '{experience}以上のフロントエンド開発実務経験があります。Vue 2/3、TypeScriptを中心に、Reactの経験もあり、企業内業務システム、パートナーポータル、金融管理システム、鉄道の監視・診断システム（大画面可視化を含む）など、多様なWebアプリケーションの開発に携わってきました。また、EChartsとWebSocketを活用したリアルタイムデータ可視化を得意としています。',
       '複数のプロジェクトで開発リーダーを務めたほか、フロントエンド開発を一人で担当し、フロントエンドモジュール全体を実装した経験もあります。コンポーネント化・モジュール化を通じて、開発効率とコード品質の向上に取り組んでいます。',
       '製品要件書をもとに業務背景や製品ロジックを理解し、機能要件と業務フローを整理したうえで、具体的なフロントエンド実装方針に落とし込むことができます。',
       '現在は、ClaudeやCopilotなどのAIツールを積極的に活用し、プロジェクト分析、コード生成、デバッグを行っています。生成されたコードは必ず自分でレビューし、開発効率と品質の向上に取り組んでいます。',
@@ -142,6 +142,7 @@ export const messages: Record<Locale, PortfolioCopy> = {
       '5Gクラウド信号運用・保守診断システム': '5Gクラウド信号運用・保守診断システム',
       福州地下鉄スマート運用保守統合プラットフォーム: '福州地下鉄スマート運用保守統合プラットフォーム',
       大金所: '大金所（松果財富）',
+      '大金所 H5版': '大金所 H5版（モバイル向け）',
       雪松大学: '雪松大学',
       資産管理システム: '資産管理システム',
     },
@@ -174,7 +175,7 @@ export const messages: Record<Locale, PortfolioCopy> = {
         company: '雪松控股',
         period: '2018.04–2020.10',
         summary: 'グループ向けサービス・業務システムのフロントエンド開発を主導。',
-        projects: ['大金所', '雪松大学', '資産管理システム'],
+        projects: ['大金所', '大金所 H5版', '雪松大学', '資産管理システム'],
       },
       {
         company: '広州楽特信息科技有限公司',
@@ -413,6 +414,22 @@ export const messages: Record<Locale, PortfolioCopy> = {
         ],
       },
       {
+        category: '金融 / H5モバイル',
+        title: '大金所 H5版（モバイル向け）',
+        description: '大金所アプリの簡易版として提供するH5システム。会員登録、ログイン、取引管理、金融商品のクイック購入、資金の償還などの機能を、顧客向けに提供。',
+        technologies: ['React', 'Redux', 'React Router', 'Webpack', 'Ant Design'],
+        challenges: [],
+        solutions: [],
+        responsibilities: [
+          'H5版の開発を担当。拡張性の確保とコード量の削減のため、コンポーネント化・モジュール化とコード整理に取り組んだ。',
+          'フロント・バック間で非対称暗号によるデータ通信を採用。',
+        ],
+        results: [
+          '開発効率の向上とバグの低減に貢献。',
+          '顧客情報の安全性を確保。',
+        ],
+      },
+      {
         category: '社内サービス / H5・管理画面',
         title: '雪松大学',
         description: '「雪松大学」は、雪松社内の従業員向けにイベントや研修を管理するプラットフォームです。イベントの予約、申込、情報検索、運営管理などの機能を提供します。「雪松互聯」APPに組み込まれたH5モバイル版と、それに対応する運営管理システムで構成され、従業員と運営管理担当者それぞれにサービスを提供します。',
@@ -483,7 +500,7 @@ export const messages: Record<Locale, PortfolioCopy> = {
     heroEducationDegree: "Bachelor's degree",
     heroSummaryTitle: 'Career overview',
     heroSummaryParagraphs: [
-      'I have at least {experience} of hands-on frontend development experience. My core technologies are Vue 2/3, React, and TypeScript, and I have contributed to a wide range of web applications, including internal business systems, partner portals, financial management systems, and railway monitoring and diagnostics systems with large-screen visualizations. I also specialize in real-time data visualization using ECharts and WebSocket.',
+      'I have at least {experience} of hands-on frontend development experience. My core technologies are Vue 2/3 and TypeScript, and I also have experience with React. I have contributed to a wide range of web applications, including internal business systems, partner portals, financial management systems, and railway monitoring and diagnostics systems with large-screen visualizations. I also specialize in real-time data visualization using ECharts and WebSocket.',
       'I have led frontend development on several projects and have also independently owned entire frontend modules as the sole frontend developer. I focus on improving development efficiency and code quality through component-based and modular design.',
       'Starting from product requirement documents, I can understand business context and product logic, clarify functional requirements and workflows, and translate them into concrete frontend implementation plans.',
       'Currently, I actively use AI tools such as Claude and Copilot for project analysis, code generation, and debugging, and I always review the generated code myself to improve development efficiency and quality.',
@@ -502,6 +519,7 @@ export const messages: Record<Locale, PortfolioCopy> = {
       '5G Cloud Signal Operations and Maintenance Diagnosis System': '5G Cloud Signal Operations and Maintenance Diagnosis System',
       'Fuzhou Metro Intelligent Operations and Maintenance Integrated Platform': 'Fuzhou Metro Intelligent Operations and Maintenance Integrated Platform',
       Dajinsuo: 'Dajinsuo (Songguo Wealth)',
+      'Dajinsuo H5': 'Dajinsuo H5 (Mobile)',
       'Cedar University': 'Cedar University',
       'Asset Management System': 'Asset Management System',
     },
@@ -534,7 +552,7 @@ export const messages: Record<Locale, PortfolioCopy> = {
         company: 'Cedar Holdings Group Co., Ltd.',
         period: '2018.04–2020.10',
         summary: 'Led frontend development for group services and business systems.',
-        projects: ['Dajinsuo', 'Cedar University', 'Asset Management System'],
+        projects: ['Dajinsuo', 'Dajinsuo H5', 'Cedar University', 'Asset Management System'],
       },
       {
         company: 'Guangzhou Lete Information Technology Co., Ltd.',
@@ -773,6 +791,22 @@ export const messages: Record<Locale, PortfolioCopy> = {
         ],
       },
       {
+        category: 'FINANCE / H5 MOBILE',
+        title: 'Dajinsuo H5 (Mobile)',
+        description: 'An H5 system offered as a simplified version of the Dajinsuo app, providing customers with registration, login, transaction management, quick purchases of financial products, and redemption of funds.',
+        technologies: ['React', 'Redux', 'React Router', 'Webpack', 'Ant Design'],
+        challenges: [],
+        solutions: [],
+        responsibilities: [
+          'Developed the H5 version, organizing code and applying component-based and modular design to improve extensibility and reduce code volume.',
+          'Used asymmetric encryption for data communication between the frontend and backend.',
+        ],
+        results: [
+          'Contributed to improved development efficiency and fewer bugs.',
+          'Helped protect customer information.',
+        ],
+      },
+      {
         category: 'EMPLOYEE SERVICES / H5 AND ADMIN',
         title: 'Cedar University',
         description: 'Cedar University is an activity and training management platform for Xuesong employees, offering event booking, registration, information lookup, and operations management. The system consists of an H5 mobile application embedded in the Xuesong Connect app and a supporting operations administration system, serving employees and operations staff respectively.',
@@ -843,7 +877,7 @@ export const messages: Record<Locale, PortfolioCopy> = {
     heroEducationDegree: '本科毕业',
     heroSummaryTitle: '职业概况',
     heroSummaryParagraphs: [
-      '我拥有{experience}以上的前端开发实战经验，以 Vue 2/3、React、TypeScript 为核心技术栈，参与过多种 Web 应用的开发，涵盖企业内部业务系统、合作伙伴门户、金融管理系统以及铁路监控与诊断系统（含大屏可视化）等领域。此外，我擅长利用 ECharts 和 WebSocket 实现实时数据可视化。',
+      '我拥有{experience}以上的前端开发实战经验，以 Vue 2/3、TypeScript 为核心技术栈，也有 React 开发经验，参与过多种 Web 应用的开发，涵盖企业内部业务系统、合作伙伴门户、金融管理系统以及铁路监控与诊断系统（含大屏可视化）等领域。此外，我擅长利用 ECharts 和 WebSocket 实现实时数据可视化。',
       '我曾在多个项目中担任开发负责人，也曾作为唯一的前端开发人员独立负责整个前端模块；致力于通过组件化和模块化提升开发效率与代码质量。',
       '我能够从产品需求文档出发，理解业务背景与产品逻辑，梳理功能需求和业务流程，并将需求转化为具体的前端实现方案。',
       '现在，我积极使用 Claude、Copilot 等 AI 工具进行项目分析、代码生成和调试，并在之后自行审阅代码，努力提升开发效率与质量。',
@@ -862,6 +896,7 @@ export const messages: Record<Locale, PortfolioCopy> = {
       '5G云信号运维诊断系统': '5G云信号运维诊断系统',
       福州地铁智能运维综合平台: '福州地铁智能运维综合平台',
       大金所: '大金所（松果财富）',
+      '大金所 H5': '大金所 H5（移动端）',
       雪松大学: '雪松大学',
       资产管理系统: '资产管理系统',
     },
@@ -894,7 +929,7 @@ export const messages: Record<Locale, PortfolioCopy> = {
         company: '雪松控股',
         period: '2018.04–2020.10',
         summary: '主导集团业务平台和业务系统的前端开发。',
-        projects: ['大金所', '雪松大学', '资产管理系统'],
+        projects: ['大金所', '大金所 H5', '雪松大学', '资产管理系统'],
       },
       {
         company: '广州乐特信息科技有限公司',
@@ -1130,6 +1165,22 @@ export const messages: Record<Locale, PortfolioCopy> = {
           '落地 RSA + AES 混合加密传输方案，满足金融业务场景下对敏感数据传输安全性的要求。',
           '支撑项目自 2018 年 5 月首次上线后的持续迭代，累计经历数十次版本发布，保障平台业务功能及营销活动的持续开展。',
           '截至 2019 年底，平台产品销售额突破 50 亿元人民币。',
+        ],
+      },
+      {
+        category: '金融 / H5 移动端',
+        title: '大金所 H5（移动端）',
+        description: '作为大金所 App 简化版提供的 H5 系统，面向客户提供会员注册、登录、交易管理、金融产品快捷购买及资金赎回等功能。',
+        technologies: ['React', 'Redux', 'React Router', 'Webpack', 'Ant Design'],
+        challenges: [],
+        solutions: [],
+        responsibilities: [
+          '负责 H5 版开发，通过组件化、模块化及代码整理，提高扩展性并减少代码量。',
+          '在前后端之间采用非对称加密进行数据通信。',
+        ],
+        results: [
+          '提升开发效率，减少 Bug。',
+          '保障客户信息安全。',
         ],
       },
       {
